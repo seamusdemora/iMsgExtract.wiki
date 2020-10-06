@@ -20,4 +20,7 @@ A [quick search](https://duckduckgo.com/?q=imessage+database&t=hk&atb=v241-6ck&i
 
 2. [Here’s how you can access your entire iMessage history on your Mac](https://towardsdatascience.com/heres-how-you-can-access-your-entire-imessage-history-on-your-mac-f8878276c6e9) 
 
-3. [Analyzing iMessage conversations](https://stmorse.github.io/journal/iMessage.html)
+3. [Analyzing iMessage conversations](https://stmorse.github.io/journal/iMessage.html) 
+
+4. [Q&A: Dates format in Message's chat.db](https://apple.stackexchange.com/questions/114168/dates-format-in-messages-chat-db) 
+
